@@ -1,0 +1,3 @@
+Hazing is forcing someone to physically or emotion hurt, or being ostractized for not doing it, in order to join a club or group. It is bad because people will get hurt and can possibly die if extreme enough. 
+Yes it can happen in CS, when people are doing things and are just making fun of your code because they feel that they are bettter for whatever reason.
+The DUnning-Krueger effect is the idea that people misunderstand their skills based on how much they know, smarter=more critical, worsse=less critical. It can be bad in CS because people aren't getting help or people are not doing as well as they could be, and being critical.
