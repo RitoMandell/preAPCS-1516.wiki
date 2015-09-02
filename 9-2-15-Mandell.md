@@ -12,7 +12,7 @@ The steps to creativity are:
 
 4th: Think about it
 
-5th: Think off something you haven't seen.
+5th: Think off something you haven't seen about that thing, or something completly new.
 
 6th: Act on that.
 
