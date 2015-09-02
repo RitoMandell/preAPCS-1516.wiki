@@ -8,7 +8,7 @@ The steps to creativity are:
 
 2nd: Be able to think
 
-3rd: Focus on something
+3rd: Focus on something to get inspirational.
 
 4th: Think about it
 
